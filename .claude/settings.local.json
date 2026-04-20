@@ -6,7 +6,10 @@
       "Bash(mkdir -p \"C:/Users/masocampus/.claude/skills/git-smart-commit\")",
       "Bash(cp -r \"C:/Users/masocampus/.claude/plugins/cache/local/git-smart-commit/unknown/skills/git-smart-commit/.\" \"C:/Users/masocampus/.claude/skills/git-smart-commit/\")",
       "WebSearch",
-      "Bash(curl -s http://localhost:5173)"
+      "Bash(curl -s http://localhost:5173)",
+      "Skill(update-config)",
+      "Bash(cp \".claude/hooks/deny-sensitive-files.js\" \".claude/hooks/deny-sensitive-files.cjs\")",
+      "Bash(cp \".claude/hooks/test-hook.js\" \".claude/hooks/test-hook.cjs\")"
     ]
   }
 }
