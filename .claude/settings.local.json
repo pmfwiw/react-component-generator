@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:/Users/masocampus/.claude/plugins/cache/local/git-smart-commit/unknown/skills/git-smart-commit\")",
+      "Bash(cp -r \"C:/Users/masocampus/.claude/plugins/cache/claude-plugins-official/skill-creator/unknown/skills/git-smart-commit/.\" \"C:/Users/masocampus/.claude/plugins/cache/local/git-smart-commit/unknown/skills/git-smart-commit/\")",
+      "Bash(mkdir -p \"C:/Users/masocampus/.claude/skills/git-smart-commit\")",
+      "Bash(cp -r \"C:/Users/masocampus/.claude/plugins/cache/local/git-smart-commit/unknown/skills/git-smart-commit/.\" \"C:/Users/masocampus/.claude/skills/git-smart-commit/\")",
+      "WebSearch",
+      "Bash(curl -s http://localhost:5173)"
+    ]
+  }
+}
